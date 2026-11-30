@@ -1,0 +1,8 @@
+# Overrides the invalid UI build settings (base "Google search", command "all").
+[build]
+  base = "."
+  # No build step yet: the repository has no application source.
+  # Replace with your real build command (e.g. "npm run build") once the app is pushed.
+  command = "echo 'No build step configured'"
+  # Static placeholder page. Change to your build output folder (e.g. "dist") later.
+  publish = "public"
